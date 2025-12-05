@@ -1,0 +1,16 @@
+.header {
+    height: 100px;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    ul {
+        display: flex;
+        justify-content: space-around;
+        width: 500px;
+    }
+
+    
+}
